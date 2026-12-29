@@ -1,4 +1,4 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8">
+<!doctype html><html lang="id"><head><meta name="color-scheme" content="only light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pawiwahan Kinanti &amp; Bagas</title>
 <meta name="claude:search" content="Undangan pernikahan digital bertema adat Jawa dengan sampul batik yang terbelah, rumah joglo, gunungan, merak, dan teratai bergaya ukiran. Berisi profil mempelai, acara, lokasi, cerita, galeri, ucapan, RSVP, dan hadiah digital. Javanese animated wedding invitation.">
@@ -137,7 +137,13 @@ body:not(.buka) #ctl,.scroll #ctl,body:not(.scroll) nav{opacity:0;visibility:hid
 .album{display:flex;flex-wrap:wrap;justify-content:space-between}.album img,.album p{flex:0 0 47%;width:47%;min-width:0}.sc:not(.on) .title{display:none}
 .lace:after{content:"";position:absolute;inset:5px;z-index:-1;background:#f6ecd9;border:1px solid #cdb48c}
 .thanks p{letter-spacing:4px;margin-top:40px}.thanks h2{font-size:4.6rem;line-height:1;rotate:-6deg;clip-path:inset(-30% 100% -30% -10%);transition:clip-path 2.8s .4s}.thanks.in h2{clip-path:inset(-30% -10% -30% -10%)}
-</style></head><body>
+</style><style>
+/* selalu tema terang dan teks lebih pekat, apa pun mode HP */
+:root,:root:not([data-theme=light]),:root[data-theme=dark]{color-scheme:only light!important;--bg:#f8ebe5!important;--card:#fdf7f3!important;--ink:#4a241c!important;--terra:#8a4a3a!important;--gold:#7d561c!important}
+.frame h3{color:#7d561c}
+.frame,.frame p{color:#4a241c;font-weight:700}
+</style>
+</head><body>
 <svg width="0" height="0" style="position:absolute"><defs id="defs"></defs></svg>
 <div id="cover"><div class="half b"></div><div class="half a"></div>
 <div class="seal"><svg viewBox="-60 -110 120 130"><use href="#gunungan"/></svg><p>Pawiwahan</p><h2>Kinanti &amp; Bagas</h2><p>Katur Bapak/Ibu/Saudara/i<b id="guest">Bapak Rudi Hartono &amp; Keluarga</b></p><button class="btn" id="open">Buka undangan</button></div></div>
